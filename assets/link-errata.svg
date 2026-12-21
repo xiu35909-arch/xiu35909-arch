@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="30" viewBox="0 0 96 30" role="img" aria-label="ERRATA">
+<style>:root{color-scheme:light dark;--ink2:#6E6D69;--hair:rgba(17,17,19,.18);--accent:#FF4D1F}
+@media (prefers-color-scheme: dark){:root{--ink2:#A7A59F;--hair:rgba(242,241,236,.22);--accent:#FF5E30}}
+text{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+.t{fill:var(--ink2);font-size:11px;letter-spacing:1.4px}
+.pill{fill:none;stroke:var(--hair);stroke-width:1}
+.a{fill:none;stroke:var(--accent);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}</style>
+<rect class="pill" x="0.5" y="0.5" width="95" height="29" rx="14.5"/>
+<text class="t" x="16" y="18.8">ERRATA</text>
+<path class="a" d="M72 20 L80 12 M74 12 H80 V18"/>
+</svg>

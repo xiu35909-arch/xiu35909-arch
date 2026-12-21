@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="560" height="516" viewBox="0 0 560 516" role="img" aria-labelledby="hm-title hm-desc">
 <title id="hm-title">小貅 · 把镜头语言，带进 Agent 产品。</title>
-<desc id="hm-desc">移动版剪辑时间线：短视频编导、AI 产品经理、知错 TraceFix 三段素材依次排列，场记板写着 DIRECTOR 小貅、ROLE AI 产品经理、PRODUCTION 知错 TraceFix。</desc>
+<desc id="hm-desc">移动版剪辑时间线：短视频编导、AI 产品经理、知错 Errata 三段素材依次排列，场记板写着 DIRECTOR 小貅、ROLE AI 产品经理、PRODUCTION 知错 Errata。</desc>
 <style>
 :root{
   color-scheme: light dark;
@@ -136,7 +136,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingF
 <text class="ink" x="214" y="292" font-size="15" font-weight="500">AI 产品经理</text>
 <text class="ink2" x="214" y="310" font-size="13.5">前短视频编导</text>
 <text class="mono ink3" x="382" y="268" font-size="10.5" letter-spacing="1.2">PRODUCTION</text>
-<text class="ink" x="382" y="292" font-size="13.5" font-weight="500">知错 · TraceFix</text>
+<text class="ink" x="382" y="292" font-size="13.5" font-weight="500">知错 · Errata</text>
 <text class="mono ink3" x="382" y="310" font-size="10" letter-spacing="1">S 01 · T 02</text>
 
 <!-- timeline ruler -->
@@ -188,7 +188,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingF
 <text class="mono ink3" x="210" y="438" font-size="9.5" letter-spacing="0.2">AGENT · 人机协作 · 产品判断</text>
 <rect class="clip-inv" x="370" y="396" width="164" height="58" rx="5"/>
 <text class="mono bgf" x="382" y="419" font-size="11" opacity="0.62">03</text>
-<text class="bgf" x="399" y="419" font-size="13.5" font-weight="500">知错 · TraceFix</text>
+<text class="bgf" x="399" y="419" font-size="13.5" font-weight="500">知错 · Errata</text>
 <text class="mono bgf" x="382" y="438" font-size="9.5" letter-spacing="0.2" opacity="0.62">BUILDING NOW · 正在构建</text>
 
 <!-- A1 waveform -->

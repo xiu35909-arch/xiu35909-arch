@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="368" viewBox="0 0 1080 368" role="img" aria-labelledby="w-title w-desc">
-<title id="w-title">知错 · TraceFix — 让 Agent 的错误可见、可改、可复查。</title>
+<title id="w-title">知错 · Errata — 让 Agent 的错误可见、可改、可复查。</title>
 <desc id="w-desc">人工质检闭环：01 会话地图 → 02 人工标错 → 03 防错规则 → 04 纠正 · 复测。示例：把「7 人总预算 1400 元」误读为「每人 1400 元」，期望行为是总预算 1400 元。</desc>
 <style>
 :root{
@@ -50,7 +50,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingF
 
 <!-- left: copy -->
 <text class="mono ink3" x="44" y="56" font-size="11.5" letter-spacing="2">CASE 01 — SELECTED WORK</text>
-<text class="ink" x="44" y="126" font-size="46" font-weight="600">知错<tspan class="ink3" font-weight="400"> · </tspan><tspan class="mono" font-size="39" font-weight="500">TraceFix</tspan></text>
+<text class="ink" x="44" y="126" font-size="46" font-weight="600">知错<tspan class="ink3" font-weight="400"> · </tspan><tspan class="mono" font-size="39" font-weight="500">Errata</tspan></text>
 <text class="ink2" x="44" y="166" font-size="20">让 Agent 的错误可见、可改、可复查。</text>
 <rect class="pill" x="44.0" y="186" width="92.0" height="26" rx="13.0"/>
 <text class="mono ink2" x="56.0" y="202.6" font-size="10" letter-spacing="0.8">DSH PLUGIN</text>
@@ -64,9 +64,9 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingF
 <text class="mono ink2" x="381.2" y="202.6" font-size="10" letter-spacing="0.8">278 TESTS</text>
 <text class="ink2" x="44" y="250" font-size="14.5">把会话、推理和工具调用放上同一张地图；找到错误，保存证据，<tspan x="44" dy="23">形成防错规则，再验证后续结果。</tspan></text>
 
-<rect class="pill" x="44" y="292" width="291" height="36" rx="18"/>
-<text class="mono ink2" x="64" y="314.5" font-size="11.8">github.com/xiu35909-arch/tracefix</text>
-<path class="link-ic" d="M306 318 L315 309 M308.5 309 H315 V315.5"/>
+<rect class="pill" x="44" y="292" width="276" height="36" rx="18"/>
+<text class="mono ink2" x="64" y="314.5" font-size="11.8">github.com/xiu35909-arch/errata</text>
+<path class="link-ic" d="M292 318 L301 309 M294.5 309 H301 V315.5"/>
 
 <!-- right: review loop -->
 <rect class="track" x="616" y="92" width="408" height="196" rx="30"/>
