@@ -23,8 +23,6 @@
 <p align="center">
   <a href="https://github.com/xiu35909-arch/tracefix"><img height="30" src="https://raw.githubusercontent.com/xiu35909-arch/xiu35909-arch/main/assets/link-tracefix.svg" alt="TraceFix 仓库"></a>
   &nbsp;&nbsp;
-  <a href="https://github.com/liangmianya/dsh-synapse/pull/71"><img height="30" src="https://raw.githubusercontent.com/xiu35909-arch/xiu35909-arch/main/assets/link-pr.svg" alt="上游提案：dsh-synapse PR #71"></a>
-  &nbsp;&nbsp;
   <a href="mailto:hello@example.com"><img height="30" src="https://raw.githubusercontent.com/xiu35909-arch/xiu35909-arch/main/assets/link-email.svg" alt="邮箱"></a>
 </p>
 
@@ -39,8 +37,8 @@
 ### 沿革 LINEAGE
 
 - 短视频编导 → AI 产品经理
-- [dsh-synapse #71](https://github.com/liangmianya/dsh-synapse/pull/71)：给会话地图加上人工质检、长期防错规则与推理中文解读的上游提案
-- TraceFix 是该提案的独立延续：DeepSeek Harness 的 Web 端人工质检插件，MIT，278 项自动化测试
+- 从 dsh-synapse 的会话地图出发，把「人工质检、防错规则、推理中文解读」做成独立插件
+- TraceFix：DeepSeek Harness 的 Web 端人工质检插件，MIT 开源，278 项自动化测试
 
 <p align="center">
   <img width="100%" src="https://raw.githubusercontent.com/xiu35909-arch/xiu35909-arch/main/assets/footer.svg" alt="End of reel · 谢谢观看">
