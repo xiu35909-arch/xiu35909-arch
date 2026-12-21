@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="56" viewBox="0 0 1080 56" role="img" aria-labelledby="fv2-title fv2-desc">
+<title id="fv2-title">王靖 · xiu35909@gmail.com · xiu35909-arch.github.io</title>
+<desc id="fv2-desc">页脚签名：王靖 · xiu35909@gmail.com · xiu35909-arch.github.io。两端各有一个 5×5 小方块，两条虚线向中间延伸，签名居中。</desc>
+<style>
+:root{color-scheme:light dark;--ink2:#6E6D69;--ink3:#A3A19B;--hair:rgba(17,17,19,.18)}
+@media (prefers-color-scheme: dark){:root{--ink2:#A7A59F;--ink3:#6E6C66;--hair:rgba(242,241,236,.22)}}
+text{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+.t{fill:var(--ink2);font-size:10.5px;letter-spacing:2.2px}
+.m{fill:var(--ink3)}
+</style>
+<rect class="m" x="40" y="25.5" width="5" height="5"/>
+<line x1="60" y1="28" x2="330" y2="28" stroke="var(--hair)" stroke-width="1" stroke-dasharray="1.5 5" stroke-linecap="round"/>
+<text class="t" x="540" y="32" text-anchor="middle" textLength="356" lengthAdjust="spacing">王靖 · xiu35909@gmail.com · xiu35909-arch.github.io</text>
+<line x1="750" y1="28" x2="1020" y2="28" stroke="var(--hair)" stroke-width="1" stroke-dasharray="1.5 5" stroke-linecap="round"/>
+<rect class="m" x="1035" y="25.5" width="5" height="5"/>
+</svg>
