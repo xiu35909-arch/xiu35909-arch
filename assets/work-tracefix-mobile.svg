@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="648" viewBox="0 0 560 648" role="img" aria-labelledby="wm-title wm-desc">
+<title id="wm-title">知错 · TraceFix — 让 Agent 的错误可见、可改、可复查。</title>
+<desc id="wm-desc">人工质检闭环：01 会话地图 → 02 人工标错 → 03 防错规则 → 04 纠正 · 复测。示例：把「7 人总预算 1400 元」误读为「每人 1400 元」，期望行为是总预算 1400 元。</desc>
+<style>
+:root{
+  color-scheme: light dark;
+  --bg:#FFFFFF; --ink:#111113; --ink2:#6E6D69; --ink3:#A3A19B;
+  --hair:rgba(17,17,19,.16); --hair2:rgba(17,17,19,.075); --dot:rgba(17,17,19,.11);
+  --surface:#F8F7F4; --surface-stroke:rgba(17,17,19,.13);
+  --accent:#FF4D1F;
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#0B0B0C; --ink:#F2F1EC; --ink2:#A7A59F; --ink3:#6E6C66;
+    --hair:rgba(242,241,236,.18); --hair2:rgba(242,241,236,.085); --dot:rgba(242,241,236,.12);
+    --surface:#151517; --surface-stroke:rgba(242,241,236,.16);
+    --accent:#FF5E30;
+  }
+}
+svg{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif}
+.mono{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+.ink{fill:var(--ink)} .ink2{fill:var(--ink2)} .ink3{fill:var(--ink3)} .acc{fill:var(--accent)} .bgf{fill:var(--bg)}
+.frame{fill:none;stroke:var(--hair2);stroke-width:1}
+.corner{fill:none;stroke:var(--ink3);stroke-width:1;opacity:.85;stroke-linecap:square}
+.pill{fill:none;stroke:var(--hair);stroke-width:1}
+.snippet{fill:var(--surface);stroke:var(--surface-stroke);stroke-width:1}
+.track{fill:none;stroke:var(--ink3);stroke-width:1.3;stroke-dasharray:0.1 7;stroke-linecap:round;opacity:.85}
+.chev{fill:none;stroke:var(--ink2);stroke-width:1.4;stroke-linecap:round;stroke-linejoin:round}
+.st{fill:var(--bg);stroke:var(--ink);stroke-width:1.25}
+.ic{fill:none;stroke:var(--ink);stroke-width:1.25;stroke-linecap:round;stroke-linejoin:round}
+.ic-f{fill:var(--bg);stroke:var(--ink);stroke-width:1.3}
+.ic-a{fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.strike{stroke:var(--accent);stroke-width:1.2;opacity:.9}
+.link-ic{fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media (prefers-reduced-motion: no-preference){
+  .track{animation:flow 1.6s linear infinite}
+}
+@keyframes flow{to{stroke-dashoffset:-7.1}}
+</style>
+<defs>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+    <circle cx="10" cy="10" r="0.85" fill="var(--dot)"/>
+  </pattern>
+</defs>
+
+<rect width="560" height="648" fill="var(--bg)"/>
+<rect width="560" height="648" fill="url(#dots)"/>
+<rect class="frame" x="1" y="1" width="558" height="646" rx="12"/>
+<path class="corner" d="M2 28 V2 H28 M532 2 H558 V28 M2 620 V646 H28 M558 620 V646 H532"/>
+
+<!-- copy -->
+<text class="mono ink3" x="28" y="48" font-size="11.5" letter-spacing="1.8">CASE 01 — SELECTED WORK</text>
+<text class="ink" x="28" y="112" font-size="40" font-weight="600">知错<tspan class="ink3" font-weight="400"> · </tspan><tspan class="mono" font-size="34" font-weight="500">TraceFix</tspan></text>
+<text class="ink2" x="28" y="146" font-size="16.5">让 Agent 的错误可见、可改、可复查。</text>
+<rect class="pill" x="26.0" y="158" width="84.0" height="24" rx="12.0"/>
+<text class="mono ink2" x="36.0" y="173.4" font-size="9.5" letter-spacing="0.7">DSH PLUGIN</text>
+<rect class="pill" x="116.0" y="158" width="58.4" height="24" rx="12.0"/>
+<text class="mono ink2" x="126.0" y="173.4" font-size="9.5" letter-spacing="0.7">WEB UI</text>
+<rect class="pill" x="180.4" y="158" width="84.0" height="24" rx="12.0"/>
+<text class="mono ink2" x="190.4" y="173.4" font-size="9.5" letter-spacing="0.7">JAVASCRIPT</text>
+<rect class="pill" x="270.4" y="158" width="39.2" height="24" rx="12.0"/>
+<text class="mono ink2" x="280.4" y="173.4" font-size="9.5" letter-spacing="0.7">MIT</text>
+<rect class="pill" x="315.6" y="158" width="77.6" height="24" rx="12.0"/>
+<text class="mono ink2" x="325.6" y="173.4" font-size="9.5" letter-spacing="0.7">278 TESTS</text>
+<text class="ink2" x="26" y="212" font-size="13.5">把会话、推理和工具调用放上同一张地图；找到错误，保存证据，<tspan x="26" dy="21">形成防错规则，再验证后续结果。</tspan></text>
+
+<rect class="pill" x="26" y="256" width="280" height="34" rx="17"/>
+<text class="mono ink2" x="44" y="277.5" font-size="11.5">github.com/xiu35909-arch/tracefix</text>
+<path class="link-ic" d="M280 279.5 L289 270.5 M282.5 270.5 H289 V277"/>
+
+<!-- review loop -->
+<rect class="track" x="76" y="352" width="408" height="196" rx="30"/>
+<path class="chev" d="M176 347 l6 5 l-6 5"/>
+<path class="chev" d="M479 392 l5 6 l5 -6"/>
+<path class="chev" d="M386 543 l-6 5 l6 5"/>
+<path class="chev" d="M71 508 l5 -6 l5 6"/>
+
+<!-- station 01 -->
+<circle class="st" cx="280" cy="352" r="20"/>
+<path class="ic" d="M271 354 L280 346 L289 354" stroke-width="1.15"/>
+<circle class="ic-f" cx="271" cy="354" r="2.6" stroke-width="1.2"/>
+<circle class="ic-f" cx="280" cy="346" r="2.6" stroke-width="1.2"/>
+<circle class="ic-f" cx="289" cy="354" r="2.6" stroke-width="1.2"/>
+
+<!-- station 02 -->
+<circle class="st" cx="484" cy="450" r="20"/>
+<line class="ic" x1="475" y1="443" x2="493" y2="443"/>
+<line class="ic" x1="475" y1="448.5" x2="487" y2="448.5"/>
+<path class="ic-a" d="M473.5 455 q3.2 -3.4 6.4 0 t6.4 0 t6.4 0" stroke-width="1.6"/>
+
+<!-- station 03 -->
+<circle class="st" cx="280" cy="548" r="20"/>
+<rect class="ic" x="270" y="538.5" width="20" height="18.5" rx="3"/>
+<line class="ic" x1="274" y1="544.5" x2="286" y2="544.5" stroke-width="1.15"/>
+<line class="ic" x1="274" y1="549.5" x2="279" y2="549.5" stroke-width="1.15"/>
+<path class="ic-a" d="M280.5 551.5 l2.1 2.1 l4 -4.6" stroke-width="1.7"/>
+
+<!-- station 04 -->
+<circle class="st" cx="76" cy="450" r="20"/>
+<path class="ic-a" d="M67 450.5 l5.5 5.5 l11 -12" stroke-width="2"/>
+
+<!-- example snippet -->
+<rect class="snippet" x="164" y="396" width="232" height="108" rx="10"/>
+<text class="mono ink3" x="180" y="416" font-size="9.5" letter-spacing="1.1">EXAMPLE · 质检片段</text>
+<text class="ink" x="180" y="438" font-size="13.5" font-weight="500">「7 人总预算 1400 元」</text>
+<path class="ic-a" d="M180 451.5 l5 5 M185 451.5 l-5 5"/>
+<text class="ink2" x="193" y="458" font-size="13">误读为「每人 1400 元」</text>
+<line class="strike" x1="192" y1="454" x2="333" y2="454"/>
+<path class="ic-a" d="M180 477.5 l4.5 4.5 l7.5 -9"/>
+<text class="ink2" x="198" y="483" font-size="13">期望行为：总预算 1400 元</text>
+
+<!-- legend -->
+<text class="mono ink3" x="76" y="606" font-size="10.5">01</text>
+<text class="ink" x="94" y="606" font-size="14.5">会话地图</text>
+<text class="mono ink3" x="162" y="605" font-size="12">→</text>
+<text class="mono ink3" x="182" y="606" font-size="10.5">02</text>
+<text class="ink" x="200" y="606" font-size="14.5">人工标错</text>
+<text class="mono ink3" x="268" y="605" font-size="12">→</text>
+<text class="mono ink3" x="288" y="606" font-size="10.5">03</text>
+<text class="ink" x="306" y="606" font-size="14.5">防错规则</text>
+<text class="mono ink3" x="374" y="605" font-size="12">→</text>
+<text class="mono ink3" x="394" y="606" font-size="10.5">04</text>
+<text class="ink" x="412" y="606" font-size="14.5">纠正 · 复测</text>
+</svg>
