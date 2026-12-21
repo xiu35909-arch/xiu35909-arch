@@ -9,6 +9,8 @@
 镜头教我看节奏、注意力和叙事；Agent 教我看过程、边界和信任。<br>
 现在，我在 DeepSeek Harness 上构建 **知错 · TraceFix**：让 Agent 的错误可见、可改、可复查。
 
+**[王靖的个人网站 ↗](https://xiu35909-arch.github.io/)**
+
 <p align="center">
   <a href="https://github.com/xiu35909-arch/tracefix">
     <picture>
