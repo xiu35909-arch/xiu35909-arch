@@ -1,16 +1,16 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1080" height="440" viewBox="0 0 1080 440" role="img" aria-labelledby="we-title we-desc">
 <title id="we-title">知错 · Errata — 每一句判断，都指回原文。</title>
-<desc id="we-desc">知错 · Errata 作品卡：面向 DeepSeek Harness 的 Web 端人工质检插件。左侧是 7 个闭环节点——会话地图、人工标错、错误集、防错规则、原生分支、人工判定、长期记忆，其中只有人工判定是实心方块，最后以「↺ 带入下一次任务」回到开头；右侧是同重双列账本。实测列：292 项自动测试；v0.6.0 · MIT；Node ≥ 22.19.0 · DSH 0.2.2-rc.5；7 个闭环节点；长期记忆 ≤ 10 条 / 16000 字。边界列：○ 单轮复测；○ 一次通过 ≠ 准确率提升；○ 不揭示全部内部思考；○ 不训练模型参数；○ Windows 未验证。脚注：没有预设的复测结论：人工判定只能由人填写。</desc>
+<desc id="we-desc">知错 · Errata 作品卡：面向 DeepSeek Harness 的 Web 端人工质检插件。左侧是 7 个闭环节点——会话地图、人工标错、错误集、防错规则、原生分支、人工判定、长期记忆，其中只有人工判定节点以橙色高亮（节点高亮，不代表判定结果），最后以「↺ 带入下一次任务」回到开头；右侧是同重双列账本。实测列：297 项自动测试；v0.7.0 · MIT；Node ≥ 22.19.0 · DSH 0.2.2-rc.5；7 个闭环节点；长期记忆 ≤ 10 条 / 16000 字。边界列：○ 单轮复测；○ 一次通过 ≠ 准确率提升；○ 不揭示全部内部思考；○ 不训练模型参数；○ Windows 未验证。脚注：没有预设的复测结论：人工判定只能由人填写。</desc>
 <style>
 :root{
   color-scheme: light dark;
-  --bg:#FFFFFF; --surface:#F8F7F4; --ink:#111113; --ink2:#6E6D69; --ink3:#A3A19B;
+  --bg:#FFFFFF; --surface:#F8F7F4; --ink:#111113; --ink2:#6E6D69; --ink3:#72706B;
   --hair:rgba(17,17,19,.16); --hair2:rgba(17,17,19,.075); --dot:rgba(17,17,19,.11);
   --surface-stroke:rgba(17,17,19,.13); --accent:#FF4D1F; --accent-text:#C93A12;
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --bg:#0B0B0C; --surface:#151517; --ink:#F2F1EC; --ink2:#A7A59F; --ink3:#6E6C66;
+    --bg:#0B0B0C; --surface:#151517; --ink:#F2F1EC; --ink2:#A7A59F; --ink3:#98968F;
     --hair:rgba(242,241,236,.18); --hair2:rgba(242,241,236,.085); --dot:rgba(242,241,236,.12);
     --surface-stroke:rgba(242,241,236,.16); --accent:#FF5E30; --accent-text:#FF5E30;
   }
@@ -43,7 +43,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingF
 <!-- top meta -->
 <rect class="acc-f" x="48" y="37" width="8" height="8"/>
 <text class="mono ink" x="62" y="46" font-size="10.5" font-weight="500" letter-spacing="1">知错 · ERRATA</text>
-<text class="mono ink2" x="1032" y="46" font-size="10" text-anchor="end" letter-spacing=".5" textLength="386" lengthAdjust="spacing">MIT · v0.6.0 · 292 TESTS · NODE ≥ 22.19.0 · DSH 0.2.2-rc.5</text>
+<text class="mono ink2" x="1032" y="46" font-size="10" text-anchor="end" letter-spacing=".5" textLength="386" lengthAdjust="spacing">MIT · v0.7.0 · 297 TESTS · NODE ≥ 22.19.0 · DSH 0.2.2-rc.5</text>
 
 <!-- left column: heading -->
 <text class="mono ink3" x="48" y="94" font-size="10" letter-spacing=".5">WEB 端人工质检插件 · DEEPSEEK HARNESS</text>
@@ -93,14 +93,14 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingF
 <text class="mono ink3" x="812" y="100" font-size="10" letter-spacing=".8">边界 · LIMITS</text>
 
 <!-- row 1 -->
-<text class="ink" x="548" y="132" font-size="12.5" font-weight="500">292 项自动测试</text>
+<text class="ink" x="548" y="132" font-size="12.5" font-weight="500">297 项自动测试</text>
 <text class="mono ink3" x="548" y="147" font-size="9.5">README · CHANGELOG · macOS + Ubuntu CI</text>
 <text class="ink" x="812" y="132" font-size="12.5" font-weight="500"><tspan class="pre">○ </tspan>单轮复测</text>
 <text class="mono ink3" x="812" y="147" font-size="10">不重放文件环境 / 工具副作用 / 权限</text>
 
 <!-- row 2 -->
-<text class="ink" x="548" y="172" font-size="12.5" font-weight="500">v0.6.0 · MIT</text>
-<text class="mono ink3" x="548" y="187" font-size="10">2026-12-21 · 纯 JavaScript Web 插件</text>
+<text class="ink" x="548" y="172" font-size="12.5" font-weight="500">v0.7.0 · MIT</text>
+<text class="mono ink3" x="548" y="187" font-size="10">2026-12-22 · 纯 JavaScript Web 插件</text>
 <text class="ink" x="812" y="172" font-size="12.5" font-weight="500"><tspan class="pre">○ </tspan>一次通过 ≠ 准确率提升</text>
 <text class="mono ink3" x="812" y="187" font-size="10">真实对比需固定模型、工具环境与独立案例</text>
 
@@ -114,7 +114,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingF
 <text class="ink" x="548" y="252" font-size="12.5" font-weight="500">7 个闭环节点</text>
 <text class="mono ink3" x="548" y="267" font-size="10">会话地图 → … → 长期记忆</text>
 <text class="ink" x="812" y="252" font-size="12.5" font-weight="500"><tspan class="pre">○ </tspan>不训练模型参数</text>
-<text class="mono ink3" x="812" y="267" font-size="10">不保证不再犯错 · 仅同一工作区</text>
+<text class="mono ink3" x="812" y="267" font-size="10">不保证不再犯错 · 仅覆盖同一工作区</text>
 
 <!-- row 5 -->
 <text class="ink" x="548" y="292" font-size="12.5" font-weight="500">长期记忆 ≤ 10 条 / 16000 字</text>

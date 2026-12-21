@@ -4,13 +4,13 @@
 <style>
 :root{
   color-scheme: light dark;
-  --bg:#FFFFFF; --surface:#F8F7F4; --ink:#111113; --ink2:#6E6D69; --ink3:#A3A19B;
+  --bg:#FFFFFF; --surface:#F8F7F4; --ink:#111113; --ink2:#6E6D69; --ink3:#72706B;
   --hair:rgba(17,17,19,.16); --hair2:rgba(17,17,19,.075); --dot:rgba(17,17,19,.11);
   --surface-stroke:rgba(17,17,19,.13); --accent:#FF4D1F; --accent-text:#C93A12;
 }
 @media (prefers-color-scheme: dark){
   :root{
-    --bg:#0B0B0C; --surface:#151517; --ink:#F2F1EC; --ink2:#A7A59F; --ink3:#6E6C66;
+    --bg:#0B0B0C; --surface:#151517; --ink:#F2F1EC; --ink2:#A7A59F; --ink3:#98968F;
     --hair:rgba(242,241,236,.18); --hair2:rgba(242,241,236,.085); --dot:rgba(242,241,236,.12);
     --surface-stroke:rgba(242,241,236,.16); --accent:#FF5E30; --accent-text:#FF5E30;
   }
@@ -33,23 +33,9 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingF
 .cursor{fill:var(--ink)}
 @media (prefers-reduced-motion: no-preference){
   .squiggle{stroke-dasharray:1;animation:heSquiggle 12s linear infinite}
-  .leader{stroke-dasharray:1;animation:heLeader 12s linear infinite}
-  .n1{animation:heNote1 12s linear infinite}
-  .n2{animation:heNote2 12s linear infinite}
-  .n3{animation:heNote3 12s linear infinite}
-  .a0,.a1{animation:heAnchorA 12s linear infinite}
-  .a2{animation:heAnchorB 12s linear infinite}
-  .a3{animation:heAnchorC 12s linear infinite}
   .cursor{animation:heBlink 1.15s steps(1) infinite}
 }
 @keyframes heSquiggle{0%,48%{stroke-dashoffset:0}49%,54%{stroke-dashoffset:1}61%,100%{stroke-dashoffset:0}}
-@keyframes heLeader{0%,52%{stroke-dashoffset:0}53%,61%{stroke-dashoffset:1}66%,100%{stroke-dashoffset:0}}
-@keyframes heNote1{0%,63%{opacity:1;transform:translateY(0)}64%,66%{opacity:0;transform:translateY(6px)}69%,100%{opacity:1;transform:translateY(0)}}
-@keyframes heNote2{0%,63%{opacity:1;transform:translateY(0)}64%,69%{opacity:0;transform:translateY(6px)}72%,100%{opacity:1;transform:translateY(0)}}
-@keyframes heNote3{0%,63%{opacity:1;transform:translateY(0)}64%,72%{opacity:0;transform:translateY(6px)}75%,100%{opacity:1;transform:translateY(0)}}
-@keyframes heAnchorA{0%,63%{opacity:1}64%,66%{opacity:0}68%,100%{opacity:1}}
-@keyframes heAnchorB{0%,63%{opacity:1}64%,69%{opacity:0}71%,100%{opacity:1}}
-@keyframes heAnchorC{0%,63%{opacity:1}64%,72%{opacity:0}74%,100%{opacity:1}}
 @keyframes heBlink{0%,54%{opacity:1}55%,100%{opacity:0}}
 </style>
 <defs>
@@ -67,7 +53,7 @@ svg{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI","PingF
 <!-- top meta -->
 <rect class="acc-f" x="48" y="36" width="10" height="10"/>
 <text class="mono ink" x="66" y="46.5" font-size="10.5" font-weight="500" letter-spacing="1.2" textLength="236" lengthAdjust="spacing">WANG JING — AI PRODUCT MANAGER</text>
-<text class="mono ink2" x="1032" y="46.5" font-size="10.5" font-weight="500" letter-spacing=".6" text-anchor="end" textLength="210" lengthAdjust="spacing">ERRATA v0.6.0 · MIT · 292 TESTS</text>
+<text class="mono ink2" x="1032" y="46.5" font-size="10.5" font-weight="500" letter-spacing=".6" text-anchor="end" textLength="210" lengthAdjust="spacing">ERRATA v0.7.0 · MIT · 297 TESTS</text>
 
 <!-- left column -->
 <rect class="acc-f" x="48" y="97" width="8" height="8"/>

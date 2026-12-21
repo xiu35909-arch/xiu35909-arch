@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="96" height="30" viewBox="0 0 96 30" role="img" aria-label="ERRATA">
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="30" viewBox="0 0 96 30" role="img" aria-labelledby="ler-title ler-desc">
+<title id="ler-title">ERRATA</title>
+<desc id="ler-desc">链接药丸：ERRATA（知错 · Errata 仓库）</desc>
 <style>:root{color-scheme:light dark;--ink2:#6E6D69;--hair:rgba(17,17,19,.18);--accent:#FF4D1F}
 @media (prefers-color-scheme: dark){:root{--ink2:#A7A59F;--hair:rgba(242,241,236,.22);--accent:#FF5E30}}
 text{font-family:ui-monospace,"SF Mono",SFMono-Regular,Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
