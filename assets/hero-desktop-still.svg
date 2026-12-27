@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="432" viewBox="0 0 1000 432" role="img" aria-labelledby="title description" lang="zh-CN">
+  <title id="title">打开王靖的个人网站</title>
+  <desc id="description">终端显示王靖的个人介绍、AI 产品案例、独立项目与公众号貅说AI。点击任意位置访问个人网站。</desc>
+  <style>
+    svg {
+      --shell: #f8fafc; --bar: #eef2f6; --line: #d4dde7; --ink: #27374a;
+      --secondary: #50647b; --faint: #65778c; --blue: #1764c4; --green: #168050;
+    }
+    @media (prefers-color-scheme: dark) {
+      svg {
+        --shell: #10161f; --bar: #19212d; --line: #323f50; --ink: #e4ebf4;
+        --secondary: #b4c2d4; --faint: #95a7bf; --blue: #75b7ff; --green: #56d99b;
+      }
+    }
+    text { font-family: "SFMono-Regular", Menlo, Consolas, "Liberation Mono", "PingFang SC", "Microsoft YaHei", monospace; font-size: 20px; fill: var(--ink) }
+    .title { fill: var(--faint); font-size: 15px; letter-spacing: .4px }
+    .prompt, .ready, .cta { fill: var(--blue); font-weight: 600 }
+    .command { font-weight: 600 }
+    .out { fill: var(--secondary) }
+    .ok { fill: var(--green); font-weight: 600 }
+    .line { stroke: var(--line); fill: none }
+    .ready { letter-spacing: .7px }
+  </style>
+  <rect x="1" y="1" width="998" height="430" rx="16" fill="var(--shell)"/>
+  <path d="M1 48 V17 a16 16 0 0 1 16 -16 H983 a16 16 0 0 1 16 16 V48Z" fill="var(--bar)"/>
+  <rect class="line" x="1" y="1" width="998" height="430" rx="16" stroke-width="1.6"/>
+  <path class="line" d="M1 48 H999 M1 373 H999"/>
+  <circle cx="24" cy="24" r="6.7" fill="#ff605c"/>
+  <circle cx="47" cy="24" r="6.7" fill="#ffbd44"/>
+  <circle cx="70" cy="24" r="6.7" fill="#2cc653"/>
+  <text x="500" y="29" text-anchor="middle" class="title">wangjing — zsh</text>
+  <g>
+    <text class="prompt" x="48" y="87">wangjing@beijing ~ %</text>
+    <text class="command" x="304" y="87" textLength="72" lengthAdjust="spacingAndGlyphs">whoami</text>
+    <text x="48" y="120" class="out">王靖 · AI 产品经理 · 独立开发者</text>
+    <g>
+      <text class="prompt" x="48" y="170">wangjing@beijing ~ %</text>
+      <text class="command" x="304" y="170" textLength="132" lengthAdjust="spacingAndGlyphs">./portfolio</text>
+    </g>
+    <g>
+      <text x="48" y="205" class="out">[ <tspan class="ok">OK</tspan> ]</text>
+      <text x="135" y="205">产品案例</text><text x="255" y="205" class="out">家装 AI 客服 / AIGC 内容工具</text>
+    </g>
+    <g>
+      <text x="48" y="239" class="out">[ <tspan class="ok">OK</tspan> ]</text>
+      <text x="135" y="239">独立项目</text><text x="255" y="239" class="out">Xiu Studio / Errata</text>
+    </g>
+    <g>
+      <text x="48" y="273" class="out">[ <tspan class="ok">OK</tspan> ]</text>
+      <text x="135" y="273">公众号</text><text x="255" y="273" class="out">貅说AI</text>
+    </g>
+    <g><text x="48" y="337" class="ready">READY</text></g>
+  </g>
+  <text class="cta" x="485" y="409.2" text-anchor="middle">打开个人网站</text>
+  <g transform="translate(558 402)"><path d="M0 0H20m-6 -6 6 6-6 6" stroke="var(--blue)" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"/></g>
+</svg>
