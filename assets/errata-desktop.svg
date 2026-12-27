@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 104" width="1000" height="104" role="img" aria-labelledby="title" lang="zh-CN">
+<title id="title">知错 · Errata · 回看 Agent 的工具调用，标出错误，修正后用原题复测。</title>
+<style>
+text{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei","Noto Sans CJK SC",Arial,sans-serif}
+.mono{font-family:"JetBrains Mono",Menlo,Consolas,"Liberation Mono","PingFang SC","Microsoft YaHei",monospace}
+</style>
+<rect width="1000" height="104" fill="#0C0C0D"/>
+<path d="M56 0.5h888" fill="none" stroke="#F5F3EF" stroke-opacity="0.17"/>
+<path aria-label="02" fill="#918F8B" d="M68.4 68.5Q65.3 68.5 62.9 65.8Q60.5 63.2 59.2 58.7Q57.9 54.1 57.9 48.5Q57.9 42.9 59.2 38.4Q60.5 33.9 62.9 31.2Q65.3 28.6 68.4 28.6Q71.6 28.6 73.9 31.2Q76.2 33.9 77.6 38.4Q78.9 42.9 78.9 48.5Q78.9 54.1 77.6 58.7Q76.2 63.2 73.9 65.8Q71.6 68.5 68.4 68.5ZM68.4 67Q71.8 67 73.4 62.4Q75 57.8 75 48.5Q75 39.2 73.4 34.6Q71.8 30 68.4 30Q65 30 63.4 34.6Q61.8 39.2 61.8 48.5Q61.8 57.8 63.4 62.4Q65 67 68.4 67ZM81.8 68Q80.8 68 80.8 67.3Q80.8 66.9 81.2 66.3L87.7 56.4Q91.7 50.3 93.6 45.8Q95.4 41.4 95.4 37.7Q95.4 34.3 94 32.5Q92.6 30.7 90 30.7Q87.4 30.7 85.3 32.5Q83.2 34.4 82.6 38.3Q82.5 39.2 81.8 39.2Q81 39.2 81.1 38.1Q81.5 34.5 83 32.4Q84.5 30.4 86.6 29.5Q88.7 28.6 90.8 28.6Q94.6 28.6 96.9 30.8Q99.3 33.1 99.3 37.1Q99.3 39.9 97.9 42.8Q96.6 45.8 94.3 49.2Q92 52.7 89 57.2L84.8 63.6Q84.5 64.1 84.8 64.4Q85.1 64.8 85.6 64.8H91.4Q93.5 64.8 94.8 64.3Q96.2 63.8 97 62.6Q97.8 61.3 98.2 58.9L98.7 56.4Q98.9 55.7 99.5 55.7Q100.3 55.7 100.2 56.6L99.5 66.8Q99.4 68 98.2 68Z"/>
+<text x="148" y="60" font-size="23" font-weight="500" fill="#F5F3EF" letter-spacing="-0.4" text-anchor="start">知错 · Errata</text>
+<text x="379" y="59" font-size="18.5" font-weight="400" fill="#B9B6B1" letter-spacing="0" text-anchor="start">回看 Agent 的工具调用，标出错误，修正后用原题复测。</text>
+<path d="M927 44h15v15m0 -15l-15 15" stroke="#F5F3EF" stroke-width="2" fill="none"/>
+</svg>
