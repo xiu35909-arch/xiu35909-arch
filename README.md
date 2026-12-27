@@ -2,8 +2,10 @@
 
 <p>
 <a href="https://xiu35909-arch.github.io/"><picture>
-  <source media="(max-width: 649px), (min-width: 768px) and (max-width: 979px)" srcset="https://raw.githubusercontent.com/xiu35909-arch/xiu35909-arch/main/assets/hero-mobile.svg">
-  <img align="top" width="100%" src="https://raw.githubusercontent.com/xiu35909-arch/xiu35909-arch/main/assets/hero-desktop.svg" alt="把模型的能力，变成用户愿意用的产品。访问王靖的个人网站">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 599px), (prefers-reduced-motion: reduce) and (min-width: 768px) and (max-width: 899px)" srcset="https://raw.githubusercontent.com/xiu35909-arch/xiu35909-arch/main/assets/hero-mobile.svg?v=terminal#still">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/xiu35909-arch/xiu35909-arch/main/assets/hero-desktop.svg?v=terminal#still">
+  <source media="(max-width: 599px), (min-width: 768px) and (max-width: 899px)" srcset="https://raw.githubusercontent.com/xiu35909-arch/xiu35909-arch/main/assets/hero-mobile.svg?v=terminal">
+  <img align="top" width="100%" src="https://raw.githubusercontent.com/xiu35909-arch/xiu35909-arch/main/assets/hero-desktop.svg?v=terminal" alt="打开王靖的个人网站，查看 AI 产品案例、独立项目和公众号貅说AI">
   </picture></a>
 </p>
 
